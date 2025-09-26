@@ -2,9 +2,12 @@
   "name": "front",
   "version": "0.1.0",
   "private": true,
-  "scripts": {
+  "homepage": "https://iamkamlesh18.github.io/Self-for-Self/",  
+"scripts": {
     "serve": "vue-cli-service serve",
-    "build": "vue-cli-service build"
+    "build": "vue-cli-service build",
+    "deploy": "gh-pages -d dist",
+    "predeploy": "npm run build"
   },
   "dependencies": {
     "assert-js": "^1.0.0",
@@ -30,6 +33,7 @@
     "@vue/cli-plugin-router": "~5.0.0",
     "@vue/cli-plugin-vuex": "~5.0.0",
     "@vue/cli-service": "~5.0.0",
+    "gh-pages": "^6.3.0",
     "vue-template-compiler": "^2.6.14"
   }
 }
